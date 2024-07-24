@@ -76,7 +76,7 @@ func createDatabaseButton() gomponents.Node {
 
 	mo := component.Modal(component.ModalParams{
 		Size:  component.SizeMd,
-		Title: "Create Database",
+		Title: "Create database",
 		Content: []gomponents.Node{
 			html.Form(
 				html.ID("create-database-form"),
@@ -144,7 +144,7 @@ func createDatabaseButton() gomponents.Node {
 	button := html.Button(
 		mo.OpenerAttr,
 		html.Class("btn btn-primary"),
-		component.SpanText("Create Database"),
+		component.SpanText("Create database"),
 		lucide.Plus(),
 	)
 
