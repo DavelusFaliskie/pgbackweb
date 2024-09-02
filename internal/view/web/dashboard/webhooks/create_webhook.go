@@ -86,7 +86,7 @@ func createWebhookForm(
 	backups []dbgen.Backup,
 ) gomponents.Node {
 	return html.Form(
-		htmx.HxPost("/dashboard/webhooks"),
+		htmx.HxPost("/dashboard/webhooks/create"),
 		htmx.HxDisabledELT("find button[type='submit']"),
 		html.Class("space-y-2"),
 
@@ -111,7 +111,7 @@ func createWebhookButton() gomponents.Node {
 		Title: "Create webhook",
 		Content: []gomponents.Node{
 			html.Div(
-				htmx.HxGet("/dashboard/webhooks/create-form"),
+				htmx.HxGet("/dashboard/webhooks/create"),
 				htmx.HxSwap("outerHTML"),
 				htmx.HxTrigger("intersect once"),
 				html.Class("p-10 flex justify-center"),
